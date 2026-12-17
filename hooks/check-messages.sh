@@ -114,4 +114,5 @@ except Exception as e:
 PYEOF
 ) || exit 0
 
-[ -n "$output" ] && printf '%s' "$output"
+if [ -n "$output" ]; then printf '%s' "$output"; fi
+exit 0
